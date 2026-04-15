@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "AI Virtual Staging",
+    "slug": "expo-ai-image-gen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "aistaging",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.phungnlg.aistaging",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "We need access to your photo library to select room photos for virtual staging.",
+        "NSCameraUsageDescription": "We need camera access to capture room photos for virtual staging."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F172A"
+      },
+      "package": "com.phungnlg.aistaging",
+      "permissions": ["READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE", "CAMERA"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image-picker",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow AI Virtual Staging to save generated images."
+        }
+      ]
+    ]
+  }
+}
